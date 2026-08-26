@@ -1,0 +1,4 @@
+{"prompt": "How do I make a vegan Carbonara without using processed store-bought fake cheese?", "expected_output": "Recommends cashew cream or sunflower seed cream, nutritional yeast, miso, and garlic for whole-food emulsion and umami."}
+{"prompt": "What can I use to substitute 2 eggs in a brownie recipe?", "expected_output": "Recommends 2 flax eggs (2 tbsp ground flaxseed + 6 tbsp water) or applesauce/aquafaba for binding and moisture."}
+{"prompt": "Why does aquafaba whip into stiff peaks like egg whites?", "expected_output": "Explains that chickpea proteins and starches trap air bubbles, mimicking albumin egg proteins."}
+{"prompt": "I am allergic to soy and cashews. What is a safe substitute for heavy cream in soup?", "expected_output": "Recommends sunflower seed cream or full-fat coconut milk while explicitly avoiding soy and cashews."}
